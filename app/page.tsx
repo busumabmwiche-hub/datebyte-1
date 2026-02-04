@@ -73,7 +73,7 @@ export default function EnchantingDateProposalApp() {
     // Step 0: Initial Question
     <motion.div key="step0" className="text-center" {...fadeInUp}>
       <h1 className="text-4xl font-bold mb-6 text-pink-600">
-        Will you go on a date with me?
+        Will You Be My Valentine?
       </h1>
       <motion.img
         initial={{ opacity: 0, scale: 0.8 }}
@@ -136,7 +136,7 @@ export default function EnchantingDateProposalApp() {
     // Step 1: Date and Time Selection
     <motion.div key="step1" className="text-center" {...fadeInUp}>
       <h2 className="text-3xl font-bold mb-6 text-pink-600">
-        YEYYYYYYYY, WHEN SHALL WE GO?
+        YEYYYYYYYY, PICK A TIME AND A DATE. LOCATION IS YOUR PLACE.
       </h2>
       <motion.img
         initial={{ opacity: 0, scale: 0.8 }}
@@ -182,15 +182,12 @@ export default function EnchantingDateProposalApp() {
     // Step 2: Food Selection
     <motion.div key="step2" className="text-center" {...fadeInUp}>
       <h2 className="text-3xl font-bold mb-6 text-pink-600">
-        What shall we feast on, my dear?
+        What are we gonna eat?
       </h2>
       <div className="grid grid-cols-2 gap-6 mb-6">
         {[
-          { name: "Lasagna", icon: <Utensils /> },
-          { name: "Chicken Pie", icon: <Utensils /> },
-          { name: "Chicken Shawarma", icon: <Utensils /> },
-          { name: "Snack Platter", icon: <Coffee /> },
-          { name: "Mix rice", icon: <Utensils /> },
+          { name: "Your Cooking", icon: <Utensils /> },
+          { name: "My Cooking", icon: <Utensils /> },
         ].map(({ name, icon }) => (
           <motion.button
             key={name}
@@ -225,7 +222,7 @@ export default function EnchantingDateProposalApp() {
     // Step 3: Movie Selection
     <motion.div key="step3" className="text-center" {...fadeInUp}>
       <h2 className="text-3xl font-bold mb-6 text-pink-600">
-        What shall we watch together?
+        We do some movies too?
       </h2>
       <div className="grid grid-cols-2 gap-6 mb-6">
         {[
